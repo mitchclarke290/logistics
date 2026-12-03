@@ -1,0 +1,22 @@
+{
+  "dry_run": false,
+  "source": "act_1983032152409370",
+  "dest": "act_2251303135431489",
+  "source_name": "Montana Construction",
+  "dest_name": "Montana Construction ",
+  "copied": [],
+  "failed_messages": [
+    "Could not migrate audience 120251819624020286: API error 400: {'message': '(#2654) No permission on event source: Do not have audience creation permission on one or more event sources(Id 1275922921225438)', 'type': 'OAuthException', 'code': 2654, 'error_subcode': 1713140, 'fbtrace_id': 'Ajq5kb4Eec3akLxmw0w06wh'}",
+    "Failed to clone Ad Set 120251819937830286: Refusing to create this ad set because audiences could not be mapped: 120251819624020286. Creating it would widen targeting.",
+    "Parent ad set for Ad 120251819988220286 was not cloned; skipping.",
+    "Parent ad set for Ad 120251819937820286 was not cloned; skipping."
+  ],
+  "engagement_audiences_skipped": [],
+  "audiences_shared": [],
+  "counts": {
+    "target_ads": 2,
+    "copied": 0,
+    "failed": 4,
+    "engagement_audiences_skipped": 0
+  }
+}

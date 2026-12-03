@@ -1,0 +1,39 @@
+{
+  "checked_at": "2026-10-26T15:21:05.710445-04:00",
+  "meta_accounts_seen": 3,
+  "google_clients_seen": 3,
+  "meta_sample": [
+    {
+      "id": "act_12304578",
+      "name": "12304578",
+      "account_status": 1
+    },
+    {
+      "id": "act_56050555",
+      "name": "Jaydien Network Solutions",
+      "account_status": 1
+    },
+    {
+      "id": "act_61488887",
+      "name": "Dekony Visuals",
+      "account_status": 1
+    }
+  ],
+  "google_sample": [
+    {
+      "id": "1556268842",
+      "name": "",
+      "level": 1
+    },
+    {
+      "id": "3843352485",
+      "name": "",
+      "level": 1
+    },
+    {
+      "id": "5773922662",
+      "name": "4S Outdoor",
+      "level": 1
+    }
+  ]
+}
