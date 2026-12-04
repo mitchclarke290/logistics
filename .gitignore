@@ -1,0 +1,10 @@
+# Client data, campaign data, briefs, dry runs, and local state
+.DS_Store
+.env
+.venv/
+__pycache__/
+*.pyc
+.openclaw/
+DREAMS.md
+memory/
+runs/
